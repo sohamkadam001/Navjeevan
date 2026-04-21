@@ -999,7 +999,7 @@ export default function LandingSPA() {
                   window.scrollTo(0, 0);
                   setActiveTab(tab.id);
                 }}
-                className={`text-sm font-bold transition-colors pb-1 ${activeTab === tab.id
+                className={`text-sm font-bold cursor-pointer transition-colors pb-1 ${activeTab === tab.id
                   ? "text-black border-b-2 border-black"
                   : "text-neutral-600 hover:text-black"
                   }`}
@@ -1011,7 +1011,7 @@ export default function LandingSPA() {
         </div>
         <div className="flex justify-end shrink-0">
           <Link href="/dashboard">
-            <button className="flex items-center gap-2 bg-blue-600 text-white text-sm px-6 py-2.5 rounded-xl font-semibold hover:bg-blue-700 transition-colors shadow-sm whitespace-nowrap">
+            <button className="flex items-center gap-2 bg-blue-600 text-white text-sm px-6 py-2.5 rounded-xl cursor-pointer font-semibold hover:bg-blue-700 transition-colors shadow-sm whitespace-nowrap">
               Student Login <LogIn size={16} />
             </button>
           </Link>
